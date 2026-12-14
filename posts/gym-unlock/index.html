@@ -7,8 +7,21 @@
     <link rel="icon" href="/favicon.svg">
     <link rel="stylesheet" type="text/css" href="/neat.css">
     <link rel="stylesheet" type="text/css" href="/custom.css">
+    <link rel="alternate" type="application/rss+xml" title="Viktor Rudebeck" href="/posts.xml">
 
     <title>Unlocking the Gym with Apple Shortcuts</title>
+
+    <meta
+      name="description"
+      content="Accessing my local gym requires a smartphone application, scanning two QR codes, and granting location permissions. I've figured out the unlocking mechanism and used Apple Shortcuts to unlock the gym doors with a single tap."
+    >
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vlovgr.se/posts/gym-unlock/">
+    <meta property="og:title" content="Unlocking the Gym with Apple Shortcuts">
+    <meta
+      property="og:description"
+      content="Accessing my local gym requires a smartphone application, scanning two QR codes, and granting location permissions. I've figured out the unlocking mechanism and used Apple Shortcuts to unlock the gym doors with a single tap."
+    >
   </head>
   <body>
     <nav>
@@ -39,10 +52,10 @@
       </p>
 
       <p>
-        Each of the two doors have an associated
+        Each of the two doors has an associated
         <a href="https://en.wikipedia.org/wiki/QR_code">QR code</a> which you're meant to scan with a smartphone camera
         and the gym's application. This works <em>passably</em>, until there's either technical issues, and it's
-        impossible to get in to the gym, or until there's a power outage and you're stuck in the mantrap.
+        impossible to get into the gym, or until there's a power outage and you're stuck in the mantrap.
       </p>
 
       <p>If you're like me, you start to wonder what's on those QR codes.</p>
@@ -173,8 +186,10 @@
       </p>
 
       <img
+        width="1166"
+        height="926"
         alt="Shortcuts step getting the contents of the login URL, using the POST method with no headers and an empty JSON body"
-        src="step-1-login-post.png"
+        src="step-1-login-post.webp"
         style="border-radius: 20px; width: 75%; height: 75%"
       >
 
@@ -186,8 +201,10 @@
       </p>
 
       <img
+        width="1210"
+        height="1358"
         alt="Shortcut that gets the file gym.json and checks if it has any value. If not, it gets the contents of the login URL, saves them to gym.json, and gets a dictionary from them. Otherwise, it gets a dictionary from the file."
-        src="step-1-login-flow.png"
+        src="step-1-login-flow.webp"
         style="border-radius: 20px; width: 75%; height: 75%"
       >
 
@@ -206,8 +223,10 @@
       </p>
 
       <img
+        width="1208"
+        height="1518"
         alt="Shortcut that adds 86400 to the current date and compares it with expire_time divided by 1000. If the date is greater, it gets the contents of the refresh URL, overwrites gym.json with them, and gets a dictionary from them. Otherwise, it gets the dictionary from the first step."
-        src="step-2-refresh-flow.png"
+        src="step-2-refresh-flow.webp"
         style="border-radius: 20px; width: 75%; height: 75%"
       >
 
@@ -227,8 +246,10 @@
       </p>
 
       <img
+        width="1210"
+        height="810"
         alt="Shortcuts step getting the contents of the check-in URL, using the POST method with the access token as a bearer token in the authorization header, and a form body with lat, lng and qr values"
-        src="step-3-unlock-flow.png"
+        src="step-3-unlock-flow.webp"
         style="border-radius: 20px; width: 75%; height: 75%"
       >
 
@@ -240,24 +261,30 @@
       </p>
 
       <img
+        width="1120"
+        height="450"
         alt="Gym folder in Shortcuts on macOS with two shortcuts, an orange Unlock Gym Door 1 and a blue Unlock Gym Door 2, both with an open padlock icon"
-        src="macos.png"
+        src="macos.webp"
         style="width: 50%; height: 50%"
       >
 
       <p>The shortcuts also automatically synchronize to iOS with the same appearance.</p>
 
       <img
+        width="580"
+        height="251"
         alt="Gym folder in Shortcuts on iOS with the same orange Unlock Gym Door 1 and blue Unlock Gym Door 2 shortcuts"
-        src="ios.png"
+        src="ios.webp"
         style="width: 50%; height: 50%"
       >
 
       <p>It's especially convenient to run the shortcuts using an Apple Watch.</p>
 
       <img
+        width="422"
+        height="349"
         alt="Shortcuts on an Apple Watch, listing the same orange Unlock Gym Door 1 and blue Unlock Gym Door 2 shortcuts"
-        src="watchos.png"
+        src="watchos.webp"
         style="width: 50%; height: 50%"
       >
 

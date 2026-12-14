@@ -7,8 +7,21 @@
     <link rel="icon" href="/favicon.svg">
     <link rel="stylesheet" type="text/css" href="/neat.css">
     <link rel="stylesheet" type="text/css" href="/custom.css">
+    <link rel="alternate" type="application/rss+xml" title="Viktor Rudebeck" href="/posts.xml">
 
     <title>Static Sites without Static Site Generators</title>
+
+    <meta
+      name="description"
+      content="If you have a small website, like a personal blog, you might not need a static site generator. Writing plain HTML and CSS works reasonably well."
+    >
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vlovgr.se/posts/static-sites/">
+    <meta property="og:title" content="Static Sites without Static Site Generators">
+    <meta
+      property="og:description"
+      content="If you have a small website, like a personal blog, you might not need a static site generator. Writing plain HTML and CSS works reasonably well."
+    >
   </head>
   <body>
     <nav>
@@ -31,7 +44,7 @@
 
       <p>
         There's almost this rule, that when starting (or in my case, restarting) a personal website or blog, there must
-        be a post about how it was setup. Because many times, the technical aspects are a lot of fun, and it let's us
+        be a post about how it was set up. Because many times, the technical aspects are a lot of fun, and it lets us
         procrastinate writing other posts. So here's my own post about exactly that, and why you might not need a
         <a href="https://en.wikipedia.org/wiki/Static_site_generator">static site generator</a>
         for your website.
@@ -46,9 +59,9 @@
       </p>
 
       <ul>
-        <li>Helps maintains consistency across pages (using templates).</li>
+        <li>Helps maintain consistency across pages (using templates).</li>
         <li>
-          Let's us write posts in
+          Lets us write posts in
           <a href="https://en.wikipedia.org/wiki/Markdown">Markdown</a> or other text-based formats.
         </li>
         <li>Enables preprocessing, like running code or generating content.</li>
@@ -99,6 +112,7 @@
 <span style="color:light-dark(#606672,#ABB2BF)">    &lt;</span><span style="color:light-dark(#AE3F4C,#F68088)">link</span><span style="color:light-dark(#8D5A25,#D19A66)"> rel</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"icon"</span><span style="color:light-dark(#8D5A25,#D19A66)"> href</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"/favicon.svg"</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
 <span style="color:light-dark(#606672,#ABB2BF)">    &lt;</span><span style="color:light-dark(#AE3F4C,#F68088)">link</span><span style="color:light-dark(#8D5A25,#D19A66)"> rel</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"stylesheet"</span><span style="color:light-dark(#8D5A25,#D19A66)"> type</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"text/css"</span><span style="color:light-dark(#8D5A25,#D19A66)"> href</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"/neat.css"</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
 <span style="color:light-dark(#606672,#ABB2BF)">    &lt;</span><span style="color:light-dark(#AE3F4C,#F68088)">link</span><span style="color:light-dark(#8D5A25,#D19A66)"> rel</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"stylesheet"</span><span style="color:light-dark(#8D5A25,#D19A66)"> type</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"text/css"</span><span style="color:light-dark(#8D5A25,#D19A66)"> href</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"/custom.css"</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
+<span style="color:light-dark(#606672,#ABB2BF)">    &lt;</span><span style="color:light-dark(#AE3F4C,#F68088)">link</span><span style="color:light-dark(#8D5A25,#D19A66)"> rel</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"alternate"</span><span style="color:light-dark(#8D5A25,#D19A66)"> type</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"application/rss+xml"</span><span style="color:light-dark(#8D5A25,#D19A66)"> title</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"Viktor Rudebeck"</span><span style="color:light-dark(#8D5A25,#D19A66)"> href</span><span style="color:light-dark(#606672,#ABB2BF)">=</span><span style="color:light-dark(#497028,#98C379)">"/posts.xml"</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
 <span style="color:light-dark(#606672,#ABB2BF)">    &lt;</span><span style="color:light-dark(#AE3F4C,#F68088)">title</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;&lt;/</span><span style="color:light-dark(#AE3F4C,#F68088)">title</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
 <span style="color:light-dark(#606672,#ABB2BF)">  &lt;/</span><span style="color:light-dark(#AE3F4C,#F68088)">head</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
 <span style="color:light-dark(#606672,#ABB2BF)">  &lt;</span><span style="color:light-dark(#AE3F4C,#F68088)">body</span><span style="color:light-dark(#606672,#ABB2BF)">&gt;</span>
@@ -122,7 +136,7 @@
         be a not-so-great experience. But my last time writing plain HTML documents was also at least 10 years ago.
         Probably more. It turned out to be a pretty refreshing experience. The standard has evolved a lot, and good
         editor support and formatters help (I have
-        <a href="https://prettier.io">Prettier</a> setup for my site).
+        <a href="https://prettier.io">Prettier</a> set up for my site).
       </p>
 
       <p>
@@ -151,7 +165,7 @@
       <p>
         It ultimately depends on your use case whether you need preprocessing or not. I initially thought I would need
         something to generate the RSS feed. But as it turns out, writing a minimal
-        <a href="/posts.xml">posts feed</a> is straightforward. But you'll probably have to limit how the feed looks
+        <a href="/posts.xml">posts feed</a> is straightforward. But you'll probably have to limit what the feed looks
         like. For example, maintaining full-text copies of posts in the feed (and updating relevant timestamps) is not
         pleasant. But most RSS readers can easily extract the full post content anyway.
       </p>
@@ -175,7 +189,7 @@
         <li>We can omit <code>index.html</code> from links, making them look how we've come to expect.</li>
         <li>It's possible to use root (<code>/</code>) links, which would otherwise refer to the file system root.</li>
         <li>It can match better with how the site works when deployed (e.g. custom 404 pages).</li>
-        <li>Having live reload enables quick previews of how the site looks like on each file save.</li>
+        <li>Having live reload enables quick previews of what the site looks like on each file save.</li>
       </ul>
 
       <p>

@@ -7,8 +7,27 @@
     <link rel="icon" href="/favicon.svg">
     <link rel="stylesheet" type="text/css" href="/neat.css">
     <link rel="stylesheet" type="text/css" href="/custom.css">
+    <link rel="alternate" type="application/rss+xml" title="Viktor Rudebeck" href="/posts.xml">
 
     <title>Jots: Functional JWTs for Scala</title>
+
+    <meta
+      name="description"
+      content="Jots is a library for working with JSON Web Tokens (JWTs) in Scala, Scala.js and Scala Native."
+    >
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vlovgr.se/posts/jots">
+    <meta property="og:title" content="Jots: Functional JWTs for Scala">
+    <meta
+      property="og:description"
+      content="Jots is a library for working with JSON Web Tokens (JWTs) in Scala, Scala.js and Scala Native."
+    >
+    <meta property="og:image" content="https://vlovgr.se/posts/jots/preview.png">
+    <meta
+      property="og:image:alt"
+      content="Jots logo of a seal balancing a red wax seal on its nose, above the tagline Functional JWTs for Scala"
+    >
+    <meta name="twitter:card" content="summary_large_image">
   </head>
   <body style="max-width: 775px">
     <nav>
@@ -38,6 +57,8 @@
       </p>
 
       <img
+        width="1280"
+        height="640"
         alt="Jots logo of a seal balancing a red wax seal on its nose, above the tagline Functional JWTs for Scala"
         src="preview.png"
       >
@@ -63,7 +84,7 @@
         <li>Uses the Cats Effect, Circe, Literally and scodec-bits Typelevel libraries in the core module.</li>
       </ul>
 
-      <h2>Cryptography</h2>
+      <h2 id="cryptography"><a href="#cryptography">Cryptography</a></h2>
 
       <p>
         Token signing and verification are built on an independent
@@ -83,7 +104,7 @@
 
       <p>The module can be used on its own when you need cross-platform cryptography.</p>
 
-      <h2>Testing</h2>
+      <h2 id="testing"><a href="#testing">Testing</a></h2>
 
       <p>
         The
@@ -99,7 +120,7 @@
         <li>Allows tests to bypass signature verification, which is something the core module prevents.</li>
       </ul>
 
-      <h2>Getting Started</h2>
+      <h2 id="getting-started"><a href="#getting-started">Getting Started</a></h2>
 
       <p>
         For more information and how to get started, head over to the

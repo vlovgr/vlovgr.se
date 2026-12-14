@@ -7,8 +7,21 @@
     <link rel="icon" href="/favicon.svg">
     <link rel="stylesheet" type="text/css" href="/neat.css">
     <link rel="stylesheet" type="text/css" href="/custom.css">
+    <link rel="alternate" type="application/rss+xml" title="Viktor Rudebeck" href="/posts.xml">
 
     <title>A Scala Alternative to AWS SDK for Java</title>
+
+    <meta
+      name="description"
+      content="If you're using Typelevel Scala, and http4s more specifically, http4s-aws can be a viable alternative to the AWS SDK for Java and does bring some benefits."
+    >
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vlovgr.se/posts/http4s-aws">
+    <meta property="og:title" content="A Scala Alternative to AWS SDK for Java">
+    <meta
+      property="og:description"
+      content="If you're using Typelevel Scala, and http4s more specifically, http4s-aws can be a viable alternative to the AWS SDK for Java and does bring some benefits."
+    >
   </head>
   <body>
     <nav>
@@ -113,7 +126,7 @@
 
       <p>
         At this point, you might think "that looks nice and all, but using the AWS SDK for Java is not so bad". It might
-        be helpful to remind ourselves how a
+        be helpful to remind ourselves what a
         <code>GetObject</code> request looks like with the AWS SDK for Java. Note that it's possible to hide this kind
         of code in a library (<a href="https://github.com/rewards-network/pure-aws">pure-aws</a>
         is an example).
@@ -181,7 +194,7 @@
         <li>
           Since http4s-aws mostly deals with signing and credential management, you are still largely in control of
           requests and responses. While support for more complex interactions (multipart uploads) is provided, it's
-          optional, for convenience, and built on-top of the same core library.
+          optional, for convenience, and built on top of the same core library.
         </li>
         <li>
           There is already support for

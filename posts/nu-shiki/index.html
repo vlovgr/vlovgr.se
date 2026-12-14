@@ -7,8 +7,21 @@
     <link rel="icon" href="/favicon.svg">
     <link rel="stylesheet" type="text/css" href="/neat.css">
     <link rel="stylesheet" type="text/css" href="/custom.css">
+    <link rel="alternate" type="application/rss+xml" title="Viktor Rudebeck" href="/posts.xml">
 
     <title>Generating Images of Nushell Commands</title>
+
+    <meta
+      name="description"
+      content="I've written a small nu-shiki script for generating nice images of Nushell commands with their outputs."
+    >
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vlovgr.se/posts/nu-shiki/">
+    <meta property="og:title" content="Generating Images of Nushell Commands">
+    <meta
+      property="og:description"
+      content="I've written a small nu-shiki script for generating nice images of Nushell commands with their outputs."
+    >
   </head>
   <body>
     <nav>
@@ -74,7 +87,7 @@
 
       <p>
         The company uses Slack for internal communication, and that is where most commands and outputs are being shared.
-        This is how that same table looks like when shared as a code block.
+        This is what that same table looks like when shared as a code block.
       </p>
 
       <img
@@ -132,7 +145,7 @@
       <p>
         Personally, I wanted something better fit for the purpose, so I started developing
         <a href="https://github.com/vlovgr/nu-shiki">nu-shiki</a>. The idea is fairly simple: instead of taking a
-        screenshot of the terminal, render a command and it's output with
+        screenshot of the terminal, render a command and its output with
         <a href="https://en.wikipedia.org/wiki/ANSI_escape_code">ANSI escape codes</a>. Then let
         <a href="https://shiki.style">Shiki</a> generate matching HTML, and take a screenshot of it.
       </p>
